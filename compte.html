@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src https://xziswsgprasyvwtuwmvj.supabase.co; form-action 'none'; base-uri 'none'" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="robots" content="noindex" />
+  <title>SAFE : mon compte</title>
+  <link rel="stylesheet" href="compte.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="logo" href="index.html">SAFE</a>
+    <noscript><p>Cette page a besoin de JavaScript. Active-le, ou écris-nous.</p></noscript>
+
+    <section id="confirmed" data-step hidden>
+      <h1 tabindex="-1">Email confirmé</h1>
+      <p>Ton compte est prêt. Ouvre l'application SAFE et connecte-toi.</p>
+    </section>
+
+    <section id="reset" data-step hidden>
+      <h1 tabindex="-1">Choisis un nouveau mot de passe</h1>
+      <form id="reset-form" method="post">
+        <label>Nouveau mot de passe (8 caractères minimum)
+          <input type="password" name="password" autocomplete="new-password" minlength="8" required />
+        </label>
+        <label>Encore une fois
+          <input type="password" name="again" autocomplete="new-password" minlength="8" required />
+        </label>
+        <button type="submit">Changer mon mot de passe</button>
+        <p class="message error" role="alert"></p>
+      </form>
+    </section>
+
+    <section id="changed" data-step hidden>
+      <h1 tabindex="-1">Mot de passe changé</h1>
+      <p>Tu as été déconnecté partout. Ouvre l'application SAFE et connecte-toi avec le nouveau.</p>
+    </section>
+
+    <section id="ask" data-step hidden>
+      <h1 tabindex="-1">Mot de passe oublié</h1>
+      <p>Donne l'email de ton compte : tu recevras un lien pour en choisir un nouveau.</p>
+      <form class="ask-form" method="post">
+        <label>Email
+          <input type="email" name="email" autocomplete="email" required />
+        </label>
+        <button type="submit">Recevoir le lien</button>
+        <p class="message error" role="alert"></p>
+      </form>
+    </section>
+
+    <section id="expired" data-step hidden>
+      <h1 tabindex="-1">Ce lien ne marche plus</h1>
+      <p>Il a expiré ou a déjà servi. Si tu confirmais ton inscription, essaie d'abord de te connecter dans l'application. Pour un mot de passe oublié, demande un nouveau lien :</p>
+      <form class="ask-form" method="post">
+        <label>Email
+          <input type="email" name="email" autocomplete="email" required />
+        </label>
+        <button type="submit">Recevoir un nouveau lien</button>
+        <p class="message error" role="alert"></p>
+      </form>
+    </section>
+
+    <section id="sent" data-step hidden>
+      <h1 tabindex="-1">Vérifie tes emails</h1>
+      <p>Si un compte existe avec cette adresse, un lien vient de partir. Pense aux courriers indésirables.</p>
+    </section>
+
+    <footer>
+      <a href="terms.html#mentions">Mentions légales</a> · <a href="privacy.html">Confidentialité</a> · <a href="mailto:monsieurgreen.pro@gmail.com">monsieurgreen.pro@gmail.com</a>
+    </footer>
+  </div>
+  <script src="compte.js"></script>
+</body>
+</html>

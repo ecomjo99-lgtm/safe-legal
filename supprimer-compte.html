@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src https://xziswsgprasyvwtuwmvj.supabase.co; form-action 'none'; base-uri 'none'" />
+  <meta name="referrer" content="no-referrer" />
+  <title>SAFE : supprimer mon compte</title>
+  <link rel="stylesheet" href="compte.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="logo" href="index.html">SAFE</a>
+
+    <section id="intro" data-step>
+      <h1 tabindex="-1">Supprimer mon compte SAFE</h1>
+      <p>Tu peux supprimer ton compte de l'application SAFE ici, sans la réinstaller. C'est <strong>définitif</strong>.</p>
+
+      <form id="delete-form" method="post">
+        <label>Email de ton compte
+          <input type="email" name="email" autocomplete="email" required />
+        </label>
+        <label>Mot de passe
+          <input type="password" name="password" autocomplete="current-password" required />
+        </label>
+        <label class="check">
+          <input type="checkbox" required />
+          <span>Je veux supprimer mon compte et tout ce qu'il contient.</span>
+        </label>
+        <button class="danger" type="submit">Supprimer mon compte</button>
+        <p class="message error" role="alert"></p>
+      </form>
+      <p><a href="compte.html">Mot de passe oublié ?</a></p>
+
+      <h2>Autres façons de faire</h2>
+      <ul>
+        <li><strong>Dans l'application</strong> : onglet Profil, puis « Supprimer mon compte ».</li>
+        <li><strong>Par email</strong> : écris à <a href="mailto:monsieurgreen.pro@gmail.com?subject=Suppression%20de%20mon%20compte%20SAFE">monsieurgreen.pro@gmail.com</a> depuis l'adresse de ton compte. Réponse sous 30 jours.</li>
+      </ul>
+
+      <h2>Ce qui est effacé</h2>
+      <ul>
+        <li>Ton email, ton mot de passe et ton pseudo.</li>
+        <li>Tes signalements, avec leur lieu. Tes photos et vidéos, en quelques minutes.</li>
+        <li>Tes confirmations, tes zones surveillées, ta liste de membres bloqués.</li>
+        <li>L'identifiant qui sert à t'envoyer des notifications.</li>
+      </ul>
+
+      <h2>Ce qui est gardé</h2>
+      <ul>
+        <li>Les décisions de modération : la date, la décision et son motif, sans ton contenu ni ton pseudo. La loi nous demande de pouvoir en rendre compte.</li>
+        <li>Les journaux techniques de l'hébergeur, quelques jours, pour la sécurité.</li>
+      </ul>
+    </section>
+
+    <section id="deleted" data-step hidden>
+      <h1 tabindex="-1">Compte supprimé</h1>
+      <p>Ton compte SAFE et ses données sont effacés. Tu peux désinstaller l'application.</p>
+    </section>
+
+    <footer>
+      <a href="terms.html#mentions">Mentions légales</a> · <a href="privacy.html">Confidentialité</a> · <a href="mailto:monsieurgreen.pro@gmail.com">monsieurgreen.pro@gmail.com</a>
+    </footer>
+  </div>
+  <script src="compte.js"></script>
+</body>
+</html>
